@@ -1,0 +1,21 @@
+{
+  "name": "javascript-practice",
+  "version": "1.0.0",
+  "description": "javascript practice ",
+  "homepage": "https://github.com/jawithahamed/javaScript_practice#readme",
+  "bugs": {
+    "url": "https://github.com/jawithahamed/javaScript_practice/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jawithahamed/javaScript_practice.git"
+  },
+  "license": "ISC",
+  "author": "jawith ahamed",
+
+  "main": "array.js",
+   "type":"module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
